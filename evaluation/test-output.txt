@@ -1,0 +1,1 @@
+No deterministic code suite: this skill is a management workflow. See behavioural-cases.md.

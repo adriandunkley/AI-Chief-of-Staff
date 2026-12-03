@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Chief of Staff: choose a management action from the evidence</title>
+  <desc id="desc">Start with the work agreement and observed evidence. Identify whether the next action should clarify the result, change scope or capacity, develop capability, or use a formal process. The accountable human decides. Record the action and review delivery evidence before revisiting the agreement.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#27475d"/></marker>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#132d40;text-anchor:middle}
+      .title{font-size:27px;font-weight:700}
+      .body{font-size:23px}
+      .small{font-size:20px}
+      .heading{font-size:25px;font-weight:700}
+      .line{fill:none;stroke:#27475d;stroke-width:2.5;marker-end:url(#arrow)}
+      .box{fill:#f3f7fa;stroke:#9eb5c4;stroke-width:1.5}
+      .choice{fill:#edf5f0;stroke:#86a997;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="500" height="1080" rx="16" fill="#ffffff"/>
+  <text class="title" x="250" y="40">Chief of Staff</text>
+  <text class="body" x="250" y="74">Choose the action from the evidence</text>
+  <rect class="box" x="35" y="110" width="430" height="122" rx="14"/>
+  <text class="heading" x="250" y="148">What was agreed?</text>
+  <text class="body" x="250" y="181">Check the result, available time</text>
+  <text class="body" x="250" y="210">and what happened.</text>
+  <path class="line" d="M250 232V278"/>
+  <text class="heading" x="250" y="310">What needs to change?</text>
+  <rect x="20" y="340" width="460" height="260" rx="16" fill="#fafcfb" stroke="#c5d3ca" stroke-width="1.5"/>
+  <path d="M250 323V340" fill="none" stroke="#27475d" stroke-width="2.5"/>
+  <rect class="choice" x="35" y="355" width="210" height="104" rx="12"/>
+  <text class="body" x="140" y="397">Clarify</text><text class="body" x="140" y="429">the result</text>
+  <rect class="choice" x="255" y="355" width="210" height="104" rx="12"/>
+  <text class="body" x="360" y="397">Change scope</text><text class="body" x="360" y="429">or capacity</text>
+  <rect class="choice" x="35" y="477" width="210" height="104" rx="12"/>
+  <text class="body" x="140" y="519">Coach</text><text class="body" x="140" y="551">or practise</text>
+  <rect class="choice" x="255" y="477" width="210" height="104" rx="12"/>
+  <text class="body" x="360" y="519">Use the</text><text class="body" x="360" y="551">formal process</text>
+  
+  <path class="line" d="M250 600V638"/>
+  <rect x="35" y="640" width="430" height="96" rx="14" fill="#183c53"/>
+  <text class="heading" x="250" y="680" style="fill:#fff">A human decides</text>
+  <text class="body" x="250" y="713" style="fill:#fff">Check authority and hear the account.</text>
+  <path class="line" d="M250 736V777"/>
+  <rect class="box" x="35" y="780" width="430" height="96" rx="14"/>
+  <text class="heading" x="250" y="820">Record the action</text>
+  <text class="body" x="250" y="853">Owner, due point and completion check.</text>
+  <path class="line" d="M250 876V917"/>
+  <rect class="box" x="35" y="920" width="430" height="96" rx="14"/>
+  <text class="heading" x="250" y="960">Review what changed</text>
+  <text class="body" x="250" y="993">Use the result to revise the next plan.</text>
+  <text class="small" x="250" y="1054">Adrian Dunkley · adriandunkley.net</text>
+<!-- Edition: Adrian Dunkley; original method diagram by Adrian Dunkley. --></svg>

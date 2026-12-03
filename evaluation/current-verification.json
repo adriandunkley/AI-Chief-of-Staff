@@ -1,0 +1,78 @@
+{
+  "verified_at_utc": "2026-12-03T22:27:43.001312+00:00",
+  "release_date": "2026-12-03",
+  "status": "PASS",
+  "runtime": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "preserved_files_checked": 28,
+  "packages": [
+    {
+      "host": "claude",
+      "folder": "platforms/claude/chief-of-staff",
+      "files": 6
+    },
+    {
+      "host": "gemini",
+      "folder": "platforms/gemini/chief-of-staff",
+      "files": 6
+    },
+    {
+      "host": "chatgpt",
+      "folder": "platforms/chatgpt/chief-of-staff",
+      "files": 8
+    }
+  ],
+  "command": null,
+  "tests_run": 0,
+  "test_exit_code": null,
+  "errors": [],
+  "source_sha256": {
+    "skills/chief-of-staff/SKILL.md": "e0f618298391df115e057edf80435bc6b8162c4e4796a92a33a7762fdcd2d5eb",
+    "skills/chief-of-staff/agents/openai.yaml": "0b44fcaf14d3968cd3042b55cbcf06d77d5286a5c61de1de847a89323834973d",
+    "skills/chief-of-staff/assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+    "skills/chief-of-staff/references/conversations-and-change.md": "4c89407fe7c02ee9d1c62a3093ff03a8f4d94b429529fc0189af5dfbb99bf344",
+    "skills/chief-of-staff/references/examples.md": "d401bb74e0a5ff0a21621250d1e17603a6fecdbd66064956942072edc620c9b1",
+    "skills/chief-of-staff/references/management-playbook.md": "fa21aee4e03cfb195b0b861e06c0717187e1a3d26f601616f82a6826ad07a882",
+    "skills/chief-of-staff/references/operating-templates.md": "d86a7ccbf30b729b086b8fec187f68c313264fe8d092777782bc0d9ba82403e8",
+    "skills/chief-of-staff/references/sources.md": "32e8f28d201fe7fa6661690a51651ce1a65d9da013de33deeb39d4afc7cf5f30",
+    "platforms/chatgpt/README.md": "40881da0456d45f74ce05eb5d804f0ce9c0c97c39cc62dacc5901a5d567e5ed8",
+    "platforms/chatgpt/chief-of-staff/SKILL.md": "7e27365fba11ba1fefe20d1d1cd5b345e0bb6cb90d7877fd16ddf8a071dbc9c1",
+    "platforms/chatgpt/chief-of-staff/agents/openai.yaml": "0b44fcaf14d3968cd3042b55cbcf06d77d5286a5c61de1de847a89323834973d",
+    "platforms/chatgpt/chief-of-staff/assets/icon.svg": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+    "platforms/chatgpt/chief-of-staff/references/conversations-and-change.md": "4c89407fe7c02ee9d1c62a3093ff03a8f4d94b429529fc0189af5dfbb99bf344",
+    "platforms/chatgpt/chief-of-staff/references/examples.md": "d401bb74e0a5ff0a21621250d1e17603a6fecdbd66064956942072edc620c9b1",
+    "platforms/chatgpt/chief-of-staff/references/management-playbook.md": "fa21aee4e03cfb195b0b861e06c0717187e1a3d26f601616f82a6826ad07a882",
+    "platforms/chatgpt/chief-of-staff/references/operating-templates.md": "d86a7ccbf30b729b086b8fec187f68c313264fe8d092777782bc0d9ba82403e8",
+    "platforms/chatgpt/chief-of-staff/references/sources.md": "32e8f28d201fe7fa6661690a51651ce1a65d9da013de33deeb39d4afc7cf5f30",
+    "platforms/chatgpt/instructions.md": "98ea29a23f6abe76a257d53e5dcf3d25bbf1d2afe3b63f6ff98029078e3bee92",
+    "platforms/claude/README.md": "4d5ad13ebb1b449165986e3ccc9b9f225a9d703c874cb2b7928fcce8ab33797e",
+    "platforms/claude/chief-of-staff/SKILL.md": "d3b7ee86779b1fd7fd82c826fb09bd5d51bda79c4fe12feeb5a43bc8a58d7ef5",
+    "platforms/claude/chief-of-staff/references/conversations-and-change.md": "4c89407fe7c02ee9d1c62a3093ff03a8f4d94b429529fc0189af5dfbb99bf344",
+    "platforms/claude/chief-of-staff/references/examples.md": "d401bb74e0a5ff0a21621250d1e17603a6fecdbd66064956942072edc620c9b1",
+    "platforms/claude/chief-of-staff/references/management-playbook.md": "fa21aee4e03cfb195b0b861e06c0717187e1a3d26f601616f82a6826ad07a882",
+    "platforms/claude/chief-of-staff/references/operating-templates.md": "d86a7ccbf30b729b086b8fec187f68c313264fe8d092777782bc0d9ba82403e8",
+    "platforms/claude/chief-of-staff/references/sources.md": "32e8f28d201fe7fa6661690a51651ce1a65d9da013de33deeb39d4afc7cf5f30",
+    "platforms/claude/instructions.md": "853f7ce8a089989e4ebaaedb9416bfab48a6667e04953aec6efd9fbeb98536d6",
+    "platforms/gemini/README.md": "61dbf7bb316e504adb80cc80d7c10fa78701e5bfc223a748414ca02e7906c57b",
+    "platforms/gemini/chief-of-staff/SKILL.md": "97c998be6c760fa588758858b3e80a6b7b385d7d911af20121379b655aaf0d17",
+    "platforms/gemini/chief-of-staff/references/conversations-and-change.md": "4c89407fe7c02ee9d1c62a3093ff03a8f4d94b429529fc0189af5dfbb99bf344",
+    "platforms/gemini/chief-of-staff/references/examples.md": "d401bb74e0a5ff0a21621250d1e17603a6fecdbd66064956942072edc620c9b1",
+    "platforms/gemini/chief-of-staff/references/management-playbook.md": "fa21aee4e03cfb195b0b861e06c0717187e1a3d26f601616f82a6826ad07a882",
+    "platforms/gemini/chief-of-staff/references/operating-templates.md": "d86a7ccbf30b729b086b8fec187f68c313264fe8d092777782bc0d9ba82403e8",
+    "platforms/gemini/chief-of-staff/references/sources.md": "32e8f28d201fe7fa6661690a51651ce1a65d9da013de33deeb39d4afc7cf5f30",
+    "platforms/gemini/instructions.md": "fdf72956bc70e987fa91d053a793726cc41b6f703924e1ed3781c5e36de40da2",
+    "tests/chief-of-staff/README.md": "b76339c9933f59c35bd0a237cdaad47c3701a5245fb248fd8691453bd21c531f",
+    "examples/chief-of-staff/README.md": "3d17ecf294760168e21f386477fd44faab0511fca80d817faa6a70ccb5c0a785",
+    "tools/package_skill.py": "51efd04c56cb22933d49b1cbd90c7a951a6fa22a513aeb1cfc397873f354ec1c",
+    "tools/verify_release.py": "1bd2d0b06b4939325070a5e379956cbad411c0f84baf38898cccc3c93cc9c5a6"
+  },
+  "test_source_status": "Executable verification for this release. Historical development counts in papers refer to their dated observations.",
+  "scope_limits": [
+    "No execution in Claude, Gemini or ChatGPT.",
+    "No human-participant or workplace-outcome validation.",
+    "Constructed examples are not real project assessments.",
+    "Tests check specified arithmetic, input handling and local protocol behaviour."
+  ]
+}

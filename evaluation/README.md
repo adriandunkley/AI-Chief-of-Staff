@@ -1,0 +1,29 @@
+# Evaluation record
+
+## Current release verification
+
+Package integrity checks cover the canonical skill and all three platform folders. This workflow has no deterministic scoring code.
+
+Run from the repository root:
+
+```sh
+python3 tools/verify_release.py
+```
+
+To save a fresh result, use `python3 tools/verify_release.py --record`. The [current verification record](current-verification.json) contains the reproducible command, runtime, result and source-file checksums. The [test output](test-output.txt) records the executed checks. The [source manifest](source-manifest.json) records repository-relative paths and hashes for the canonical skill, complete platform packages and applicable papers.
+
+## Package checks
+
+All three platform archives were built with `tools/package_skill.py`, opened and checked for ZIP integrity and the required skill-root `SKILL.md`. See [package-build-check.json](package-build-check.json). These checks establish packaging integrity; they do not establish execution in a vendor account.
+
+## Development observations
+
+The twelve cases in behavioural-cases.md are a proposed evaluation set. They were not executed as part of this release verification.
+
+The articles and papers describe proposed methods, documented software behaviour and further validation work. Their historical counts are not a claim that the current suite is the same test source. The published checks can be rerun against this release.
+
+## What the evidence supports
+
+The software tests support the defined arithmetic, input handling and local protocol behaviours covered by those cases. The worked examples are constructed. Skill instructions establish intended operation; model responses can still vary.
+
+Native Claude, Gemini and ChatGPT execution was not tested in this release verification. No human-participant study, reviewer-reliability estimate, workplace benefit or calibrated probability is established. The weights and interpretation of any score remain proposed design choices. Software cannot establish whether the evidence supplied by a reviewer is true.

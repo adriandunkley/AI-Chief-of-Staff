@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "release_date": "2026-12-03",
+  "purpose": "Verify that the canonical skill, platform packages and preserved papers retain their specified release bytes.",
+  "preserved_files": [
+    {
+      "path": "skills/chief-of-staff/SKILL.md",
+      "sha256": "e0f618298391df115e057edf80435bc6b8162c4e4796a92a33a7762fdcd2d5eb"
+    },
+    {
+      "path": "skills/chief-of-staff/references/management-playbook.md",
+      "sha256": "fa21aee4e03cfb195b0b861e06c0717187e1a3d26f601616f82a6826ad07a882"
+    },
+    {
+      "path": "skills/chief-of-staff/references/operating-templates.md",
+      "sha256": "d86a7ccbf30b729b086b8fec187f68c313264fe8d092777782bc0d9ba82403e8"
+    },
+    {
+      "path": "skills/chief-of-staff/references/conversations-and-change.md",
+      "sha256": "4c89407fe7c02ee9d1c62a3093ff03a8f4d94b429529fc0189af5dfbb99bf344"
+    },
+    {
+      "path": "skills/chief-of-staff/references/sources.md",
+      "sha256": "32e8f28d201fe7fa6661690a51651ce1a65d9da013de33deeb39d4afc7cf5f30"
+    },
+    {
+      "path": "skills/chief-of-staff/references/examples.md",
+      "sha256": "d401bb74e0a5ff0a21621250d1e17603a6fecdbd66064956942072edc620c9b1"
+    },
+    {
+      "path": "skills/chief-of-staff/assets/icon.svg",
+      "sha256": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91"
+    },
+    {
+      "path": "skills/chief-of-staff/agents/openai.yaml",
+      "sha256": "0b44fcaf14d3968cd3042b55cbcf06d77d5286a5c61de1de847a89323834973d"
+    },
+    {
+      "path": "platforms/claude/chief-of-staff/SKILL.md",
+      "sha256": "d3b7ee86779b1fd7fd82c826fb09bd5d51bda79c4fe12feeb5a43bc8a58d7ef5"
+    },
+    {
+      "path": "platforms/claude/chief-of-staff/references/examples.md",
+      "sha256": "d401bb74e0a5ff0a21621250d1e17603a6fecdbd66064956942072edc620c9b1"
+    },
+    {
+      "path": "platforms/claude/chief-of-staff/references/conversations-and-change.md",
+      "sha256": "4c89407fe7c02ee9d1c62a3093ff03a8f4d94b429529fc0189af5dfbb99bf344"
+    },
+    {
+      "path": "platforms/claude/chief-of-staff/references/sources.md",
+      "sha256": "32e8f28d201fe7fa6661690a51651ce1a65d9da013de33deeb39d4afc7cf5f30"
+    },
+    {
+      "path": "platforms/claude/chief-of-staff/references/operating-templates.md",
+      "sha256": "d86a7ccbf30b729b086b8fec187f68c313264fe8d092777782bc0d9ba82403e8"
+    },
+    {
+      "path": "platforms/claude/chief-of-staff/references/management-playbook.md",
+      "sha256": "fa21aee4e03cfb195b0b861e06c0717187e1a3d26f601616f82a6826ad07a882"
+    },
+    {
+      "path": "platforms/gemini/chief-of-staff/SKILL.md",
+      "sha256": "97c998be6c760fa588758858b3e80a6b7b385d7d911af20121379b655aaf0d17"
+    },
+    {
+      "path": "platforms/gemini/chief-of-staff/references/examples.md",
+      "sha256": "d401bb74e0a5ff0a21621250d1e17603a6fecdbd66064956942072edc620c9b1"
+    },
+    {
+      "path": "platforms/gemini/chief-of-staff/references/conversations-and-change.md",
+      "sha256": "4c89407fe7c02ee9d1c62a3093ff03a8f4d94b429529fc0189af5dfbb99bf344"
+    },
+    {
+      "path": "platforms/gemini/chief-of-staff/references/sources.md",
+      "sha256": "32e8f28d201fe7fa6661690a51651ce1a65d9da013de33deeb39d4afc7cf5f30"
+    },
+    {
+      "path": "platforms/gemini/chief-of-staff/references/operating-templates.md",
+      "sha256": "d86a7ccbf30b729b086b8fec187f68c313264fe8d092777782bc0d9ba82403e8"
+    },
+    {
+      "path": "platforms/gemini/chief-of-staff/references/management-playbook.md",
+      "sha256": "fa21aee4e03cfb195b0b861e06c0717187e1a3d26f601616f82a6826ad07a882"
+    },
+    {
+      "path": "platforms/chatgpt/chief-of-staff/SKILL.md",
+      "sha256": "7e27365fba11ba1fefe20d1d1cd5b345e0bb6cb90d7877fd16ddf8a071dbc9c1"
+    },
+    {
+      "path": "platforms/chatgpt/chief-of-staff/agents/openai.yaml",
+      "sha256": "0b44fcaf14d3968cd3042b55cbcf06d77d5286a5c61de1de847a89323834973d"
+    },
+    {
+      "path": "platforms/chatgpt/chief-of-staff/references/examples.md",
+      "sha256": "d401bb74e0a5ff0a21621250d1e17603a6fecdbd66064956942072edc620c9b1"
+    },
+    {
+      "path": "platforms/chatgpt/chief-of-staff/references/conversations-and-change.md",
+      "sha256": "4c89407fe7c02ee9d1c62a3093ff03a8f4d94b429529fc0189af5dfbb99bf344"
+    },
+    {
+      "path": "platforms/chatgpt/chief-of-staff/references/sources.md",
+      "sha256": "32e8f28d201fe7fa6661690a51651ce1a65d9da013de33deeb39d4afc7cf5f30"
+    },
+    {
+      "path": "platforms/chatgpt/chief-of-staff/references/operating-templates.md",
+      "sha256": "d86a7ccbf30b729b086b8fec187f68c313264fe8d092777782bc0d9ba82403e8"
+    },
+    {
+      "path": "platforms/chatgpt/chief-of-staff/references/management-playbook.md",
+      "sha256": "fa21aee4e03cfb195b0b861e06c0717187e1a3d26f601616f82a6826ad07a882"
+    },
+    {
+      "path": "platforms/chatgpt/chief-of-staff/assets/icon.svg",
+      "sha256": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91"
+    }
+  ]
+}

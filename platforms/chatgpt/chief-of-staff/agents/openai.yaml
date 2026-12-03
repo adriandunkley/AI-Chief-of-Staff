@@ -1,0 +1,14 @@
+interface:
+  display_name: Chief of Staff
+  short_description: Lead people with clear decisions and fair follow-up
+  default_prompt: Use $chief-of-staff to review my team priorities and prepare a delegation
+    plan.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

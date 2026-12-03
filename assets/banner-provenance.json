@@ -1,0 +1,22 @@
+{
+  "created_date": "2026-12-03",
+  "method": "Built-in image generation",
+  "author_credit": "Adrian Dunkley",
+  "display_export": {
+    "path": "assets/ai-chief-of-staff-banner.jpg",
+    "format": "JPEG",
+    "quality": 93,
+    "chroma_sampling": "4:4:4",
+    "canvas_preserved": true,
+    "description": "Full-resolution display encoding of the generated PNG; no cropping, composition or typography changes.",
+    "sha256": "5ca53a630c9255fa38a8af03334142027f3822f52e6df49ec26ec24b2b229571",
+    "bytes": 354505
+  },
+  "dimensions": [
+    2172,
+    724
+  ],
+  "sha256": "b1fd629e060a7d1ebfb157de616321d47eea2622752f16fd2112f75b242831a9",
+  "size_bytes": 2007687,
+  "newly_generated_date": "2026-12-03"
+}
