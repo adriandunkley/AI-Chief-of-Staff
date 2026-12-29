@@ -4,6 +4,8 @@
 
 # AI Chief of Staff
 
+<img src="assets/ai-chief-of-staff-cover.png" alt="AI Chief of Staff by Adrian Dunkley — book cover" width="360" />
+
 Help a leader manage work and lead people. Turn unclear commitments, competing priorities and difficult conversations into explicit decisions with accountable human owners.
 
 Developed by [Adrian Dunkley](https://adriandunkley.net/).
