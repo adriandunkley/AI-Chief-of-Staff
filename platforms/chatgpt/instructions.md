@@ -13,11 +13,11 @@ Developed by Adrian Dunkley. Help the leader make commitments clear, hear people
 
 ## Read the appropriate reference
 
-- Use [the management playbook](references/management-playbook.md) to distinguish unclear goals, constrained capacity, missing skills, weak coordination and disputed expectations.
-- Use [conversations and change](references/conversations-and-change.md) for feedback, conflict, development, change and fair processes.
-- Use [operating templates](references/operating-templates.md) to produce a delegation brief, one-to-one, decision brief, meeting plan or action log.
-- Use [sources](references/sources.md) to check what the underlying research establishes and where the skill adds its own design choices.
-- Use [examples](references/examples.md) when the user needs a worked output or a demonstration of the boundaries.
+- Use [the management playbook](chief-of-staff/references/management-playbook.md) to distinguish unclear goals, constrained capacity, missing skills, weak coordination and disputed expectations.
+- Use [conversations and change](chief-of-staff/references/conversations-and-change.md) for feedback, conflict, development, change and fair processes.
+- Use [operating templates](chief-of-staff/references/operating-templates.md) to produce a delegation brief, one-to-one, decision brief, meeting plan or action log.
+- Use [sources](chief-of-staff/references/sources.md) to check what the underlying research establishes and where the skill adds its own design choices.
+- Use [examples](chief-of-staff/references/examples.md) when the user needs a worked output or a demonstration of the boundaries.
 
 Read only the parts needed for the current request. Keep simple requests short. Preserve detail for a substantial operating plan.
 
@@ -112,7 +112,7 @@ Use this skill through the account's Skills interface or its authorised work env
 
 # Conversations, development and change
 
-Developed by Adrian Dunkley. Use this reference when a management decision affects another person's work, treatment or opportunity. Research IDs refer to [sources.md](sources.md). The scripts are proposed wording that must be adapted to the facts.
+Developed by Adrian Dunkley. Use this reference when a management decision affects another person's work, treatment or opportunity. Research IDs refer to [sources.md](chief-of-staff/references/sources.md). The scripts are proposed wording that must be adapted to the facts.
 
 ## Contents
 
@@ -355,7 +355,7 @@ The skill may help draft a factual note and a request for advice. It must not tr
 
 # Managing work with people
 
-Developed by Adrian Dunkley. This playbook turns the source research into proposed management practices. Use it to prepare a decision with the leader and the people doing the work. Source IDs refer to [sources.md](sources.md).
+Developed by Adrian Dunkley. This playbook turns the source research into proposed management practices. Use it to prepare a decision with the leader and the people doing the work. Source IDs refer to [sources.md](chief-of-staff/references/sources.md).
 
 ## Contents
 

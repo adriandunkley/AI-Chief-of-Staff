@@ -1,16 +1,20 @@
-<p align="center">
-  <img src="assets/ai-chief-of-staff-banner.jpg" alt="Folded-paper people coordinating work around a shared plan" width="100%" />
-</p>
+<p align="center"><img src="assets/ai-chief-of-staff-cover.png" alt="AI Chief of Staff by Adrian Dunkley book cover" width="310" /></p>
 
 # AI Chief of Staff
 
-<img src="assets/ai-chief-of-staff-cover.png" alt="AI Chief of Staff by Adrian Dunkley — book cover" width="360" />
+By [Adrian Dunkley](https://adriandunkley.net/)
 
-Help a leader manage work and lead people. Turn unclear commitments, competing priorities and difficult conversations into explicit decisions with accountable human owners.
+## Table of contents
 
-Developed by [Adrian Dunkley](https://adriandunkley.net/).
+[Install a skill](#start-here) · [Try a task](#try-one-real-task) · [Read the method](#how-the-method-works) · [Evidence and limits](#evidence-and-limits)
 
-The skill combines capacity planning, delegation, decision records, one-to-ones, feedback, conflict handling and change planning. It selects an approach for the problem instead of listing frameworks without an action.
+### [Can the route list go out at noon?](field-course/README.md)
+
+A Kingston dispatcher has three hours, a busy switchboard and twelve delivery stops. Rebuild the rota before asking anyone to work faster. Then decide what the driver should see when a confirmation arrives late.
+
+[Worksheet](field-course/worksheet.md) · [Notebook](field-course/practice.ipynb) · [Python](field-course/practice.py) · [Worked answers](field-course/answers.md)
+
+Use the skill for capacity planning, delegation, decision records, one-to-ones, feedback and conversations about change. The manager remains responsible for any commitment.
 
 ## Start here
 
@@ -68,3 +72,11 @@ The [evaluation record](evaluation/README.md) separates preserved development ob
 ## Licence
 
 [MIT](LICENSE). Referenced research and third-party quotations retain their original rights and attribution.
+
+<p align="center">
+  <img src="assets/ai-chief-of-staff-banner.jpg" alt="Folded-paper people coordinating work around a shared plan" width="100%" />
+</p>
+
+## Citation and editions
+
+[Cite this book](CITATION.cff) · [Attribution and integrity checks](ATTRIBUTION.md) · [DUNKLEY book directory](https://github.com/caribbeanai/The-AI-Playbook/blob/main/BOOKS.md)

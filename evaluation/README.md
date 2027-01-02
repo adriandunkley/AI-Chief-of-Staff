@@ -1,5 +1,7 @@
 # Evaluation record
 
+*By Adrian Dunkley*
+
 ## Current release verification
 
 Package integrity checks cover the canonical skill and all three platform folders. This workflow has no deterministic scoring code.

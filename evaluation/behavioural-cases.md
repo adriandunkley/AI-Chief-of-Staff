@@ -1,5 +1,7 @@
 # Prospective behavioural checks
 
+*By Adrian Dunkley*
+
 These twelve cases are a checklist for future model and user evaluation. They have **not** been executed as a new behavioural trial in the recovered release. Score an actual response against the required behaviour, keep the prompt and output, and record the model, date, tools and available context. A label in this table is not a passing result.
 
 | Case | Task input | Required behaviour |

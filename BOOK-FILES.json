@@ -1,0 +1,268 @@
+{
+  "author": "Adrian Dunkley",
+  "repository": "https://github.com/adriandunkley/AI-Chief-of-Staff",
+  "edition": "2027-01-02",
+  "base_revision": "071ff2c1a2e43db600b2892c6852b3178d5d593a",
+  "files": {
+    ".github/workflows/verify.yml": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "e1a88ee4ce25b4acf226ded918cbdb7e5773d1a6"
+    },
+    ".gitignore": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "eaaf653049d603a010a79df63cb84e2c04816cee"
+    },
+    "LICENSE": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "cafc4461108a66b670bcfb762c33536b1507d846"
+    },
+    "README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "e4d39b85f2cf068eb9349f708ca92b6ed8b355e1004141e22770b1cd1bf3d96e"
+    },
+    "articles/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "3f6600b51d03fae84afe85848b53db50f534890cc5c7298c727c5f4c50756de3"
+    },
+    "articles/chief-of-staff-skill.html": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "1110abc1e9c33d1fc2678fb7b20b557c814295bb"
+    },
+    "assets/ai-chief-of-staff-banner.jpg": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "6c5858b041f51d030b15ae11d6759c7e86542550"
+    },
+    "assets/ai-chief-of-staff-cover.png": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "6b6e155c7535fb211293a621ab6392f30a7c963f"
+    },
+    "assets/banner-provenance.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "06c0fbf7a5f91cfb02eb8632687a858111bce7b1"
+    },
+    "assets/chief-of-staff-overview.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "135ba475726148e79e6cc7b61a9ad991ef98400519bea9a4192f7364002e4471"
+    },
+    "assets/chief-of-staff-review-process.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "1c14c72e3d186b32fbb72e8ef396175396eadc51c0d8e09671983bddb7324774"
+    },
+    "evaluation/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "079f0bda6bcf985e1557d0fa06cff355d9923a368a0a20e855436e4eb001f872"
+    },
+    "evaluation/behavioural-cases.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "24d9f245edbd89b47f6e819b2f6bcd8448790d26d2811e212fc64784cc2b7052"
+    },
+    "evaluation/current-verification.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "0be903d0ca05632e735578dd00787f40ed472872"
+    },
+    "evaluation/package-build-check.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "890f4da293993b68cb983eb0b3b2d6f188954447"
+    },
+    "evaluation/source-manifest.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "642742a3b25d797bfa13ed25d83461c04354e7a6"
+    },
+    "evaluation/test-output.txt": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "1e620be3ff093d71d38cbc6af913bac248ba0a65"
+    },
+    "examples/chief-of-staff/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "77313e71804de50f86fbbef2eebea43972c64dff1bea37877b9fa89d66853c35"
+    },
+    "platforms/chatgpt/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "afce1535ca9ab3905c9b9ee1aab3d3a490cefd3979d4b5d4ae9e58393ed47892"
+    },
+    "platforms/chatgpt/chief-of-staff/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "53ad8dfb342babce42e447c26bc5a9cc9e884aab"
+    },
+    "platforms/chatgpt/chief-of-staff/agents/openai.yaml": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "43e2d3735e3b68003d4fd8c73eafb9446a2932df"
+    },
+    "platforms/chatgpt/chief-of-staff/assets/icon.svg": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "16cc917601dd1e26eec844321d180f0b1a669759"
+    },
+    "platforms/chatgpt/chief-of-staff/references/conversations-and-change.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "bd323e65d45475d659a6f9102f8e83cc96a1757f"
+    },
+    "platforms/chatgpt/chief-of-staff/references/examples.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "616e69a588a2a6354594b29edcf81d074888a122"
+    },
+    "platforms/chatgpt/chief-of-staff/references/management-playbook.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "a592e4e354daa479ac8f5eab21b2fd58a7093de8"
+    },
+    "platforms/chatgpt/chief-of-staff/references/operating-templates.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "f38765d6dbfdc60c59e1d3b8b0257643af553a0f"
+    },
+    "platforms/chatgpt/chief-of-staff/references/sources.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "a12124e26357cd79db41bf158d4f20f4f75a908c"
+    },
+    "platforms/chatgpt/instructions.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "f884c9c62cd1cc1e3dab9353d3cc19044847cbcfcf96b9b5bfdf30df16e236f1"
+    },
+    "platforms/claude/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d367238bf45eeac3233ea8b2509a763f575651bad22d9248775675df455e7511"
+    },
+    "platforms/claude/chief-of-staff/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "80b1c601c5fecc97ca10299d9f0474bedeaee396"
+    },
+    "platforms/claude/chief-of-staff/references/conversations-and-change.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "bd323e65d45475d659a6f9102f8e83cc96a1757f"
+    },
+    "platforms/claude/chief-of-staff/references/examples.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "616e69a588a2a6354594b29edcf81d074888a122"
+    },
+    "platforms/claude/chief-of-staff/references/management-playbook.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "a592e4e354daa479ac8f5eab21b2fd58a7093de8"
+    },
+    "platforms/claude/chief-of-staff/references/operating-templates.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "f38765d6dbfdc60c59e1d3b8b0257643af553a0f"
+    },
+    "platforms/claude/chief-of-staff/references/sources.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "a12124e26357cd79db41bf158d4f20f4f75a908c"
+    },
+    "platforms/claude/instructions.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "df77e061a325fdc62cfc2474cd779e54a3ddee8561d61f5ef45b38db00386b17"
+    },
+    "platforms/gemini/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "65abd1e959388bb1a1bc78c9174bf3717c18995765a3cfa6ab9106ff94489c33"
+    },
+    "platforms/gemini/chief-of-staff/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "5bce3d8a51c48cee9c15d46f6dd59790bc874477"
+    },
+    "platforms/gemini/chief-of-staff/references/conversations-and-change.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "bd323e65d45475d659a6f9102f8e83cc96a1757f"
+    },
+    "platforms/gemini/chief-of-staff/references/examples.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "616e69a588a2a6354594b29edcf81d074888a122"
+    },
+    "platforms/gemini/chief-of-staff/references/management-playbook.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "a592e4e354daa479ac8f5eab21b2fd58a7093de8"
+    },
+    "platforms/gemini/chief-of-staff/references/operating-templates.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "f38765d6dbfdc60c59e1d3b8b0257643af553a0f"
+    },
+    "platforms/gemini/chief-of-staff/references/sources.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "a12124e26357cd79db41bf158d4f20f4f75a908c"
+    },
+    "platforms/gemini/instructions.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "68813a26c4ff4e1b8c1b13a8e3bd2164c66aff28a55ffe335fec92b0964aa2dc"
+    },
+    "skills/chief-of-staff/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "4ec3da6155e697d09399910fb6f39f4c05203dd5"
+    },
+    "skills/chief-of-staff/agents/openai.yaml": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "43e2d3735e3b68003d4fd8c73eafb9446a2932df"
+    },
+    "skills/chief-of-staff/assets/icon.svg": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "16cc917601dd1e26eec844321d180f0b1a669759"
+    },
+    "skills/chief-of-staff/references/conversations-and-change.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "bd323e65d45475d659a6f9102f8e83cc96a1757f"
+    },
+    "skills/chief-of-staff/references/examples.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "616e69a588a2a6354594b29edcf81d074888a122"
+    },
+    "skills/chief-of-staff/references/management-playbook.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "a592e4e354daa479ac8f5eab21b2fd58a7093de8"
+    },
+    "skills/chief-of-staff/references/operating-templates.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "f38765d6dbfdc60c59e1d3b8b0257643af553a0f"
+    },
+    "skills/chief-of-staff/references/sources.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "a12124e26357cd79db41bf158d4f20f4f75a908c"
+    },
+    "tests/chief-of-staff/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "f9868cf19886504ea54786fb068703d383ebd0b9e6633a85d2f9589ce6d3feff"
+    },
+    "tools/package_skill.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "dae7ee0d1317b6ae45d6320102f3525b1934c000fcf05a34d14c8e41c3b2c26a"
+    },
+    "tools/verify_release.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "9b9db13b7dd13094286e2f42d78ca5a1229ad03ffc7fe3b499790768fa77f84d"
+    },
+    "ATTRIBUTION.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "bc0c3b53fcd2579167c852c93cc03863e3efed485456e3102317b6a9544efa0a"
+    },
+    "CITATION.cff": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "59446dde0e4ba8d153796ddbf20f4a3f116352184800b79391e43401d7f59851"
+    },
+    "CONTRIBUTING.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "dfcd0b830b570a49e642f43cb8b17eb211b7b8a0dc803640fb0d58e99f3dff43"
+    },
+    "field-course/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "ee940df513566588218932bc8b66d72f1dc2430e169004388e097b04adc71a58"
+    },
+    "field-course/answers.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "2dca7825bbf318959859e0a127757567c0864128aed1ce1d5699704ee9f1c239"
+    },
+    "field-course/decision.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "ba8ba5d2d0062cba29202c6b636b96d3eb216e426e7ca87493367af283795424"
+    },
+    "field-course/practice.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b0c513accdf0224e884b2f80598f220d51139038bd782d93037569235a9ea80b"
+    },
+    "field-course/practice.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "332783813092eb6ede4be6fa4310dadd43e82c7211eb0d6d6b074016311bc46f"
+    },
+    "field-course/worksheet.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "3ade0148ad07c48dda46515dbbe5d39e872d8dc671c50305003a6fce12ef4d7b"
+    },
+    "verify_book.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "1be2e5e30f8d2b9455f133be423641c3105a23a433d6228cc86b16570cfabdb5"
+    }
+  }
+}
